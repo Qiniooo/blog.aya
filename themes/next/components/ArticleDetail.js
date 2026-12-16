@@ -103,17 +103,6 @@ export default function ArticleDetail(props) {
 
         {showArticleInfo && (
           <>
-            {/* 分享 */}
-            <ShareBar post={post} />
-
-            {/* 版权声明 */}
-            {post?.type === 'Post' && (
-              <ArticleCopyright
-                author={siteConfig('AUTHOR')}
-                url={url}
-                {...props}
-              />
-            )}
 
             {/* 推荐文章 */}
             {post?.type === 'Post' && (
