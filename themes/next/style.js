@@ -126,6 +126,8 @@ const Style = () => {
         font-size: 0.92em;
         margin: 0.9em 0;
         width: 100%;
+        display: table !important;
+        white-space: normal !important;
         table-layout: fixed;
       }
       #theme-next .notion-simple-table col:first-child {
@@ -143,23 +145,20 @@ const Style = () => {
       }
       #theme-next .notion-simple-table td:first-child,
       #theme-next .notion-simple-table th:first-child {
-        width: 26%;
+        width: 26% !important;
+        min-width: 0 !important;
+        max-width: 26% !important;
         font-weight: 700;
         color: #111827;
         white-space: nowrap;
       }
+      #theme-next .notion-simple-table td:last-child,
+      #theme-next .notion-simple-table th:last-child {
+        width: 74% !important;
+      }
       .dark #theme-next .notion-simple-table td:first-child,
       .dark #theme-next .notion-simple-table th:first-child {
         color: #f3f4f6;
-      }
-      #theme-next .notion-code {
-        padding: 10px 14px !important;
-        margin: 0.55em 0 !important;
-        font-size: 0.84em;
-        line-height: 1.55;
-      }
-      #theme-next .code-toolbar {
-        margin: 0.55em 0;
       }
       #theme-next .code-toolbar .toolbar-item button,
       #theme-next .code-toolbar .toolbar-item span {
