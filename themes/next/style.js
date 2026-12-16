@@ -39,6 +39,7 @@ const Style = () => {
         line-height: 1.8;
         color: #3f4756;
         overflow-wrap: break-word;
+        letter-spacing: normal;
       }
       .dark #theme-next #article-wrapper .notion {
         color: #c9ced6;
