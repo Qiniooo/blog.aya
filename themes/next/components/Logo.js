@@ -15,9 +15,9 @@ const Logo = props => {
           data-aos-duration='500'
           data-aos-once='true'
           data-aos-anchor-placement='top-bottom'
-          className='text-4xl font-bold tracking-tight text-gray-900 dark:text-white logo'>
+          className='text-4xl font-semibold tracking-[0.05em] text-[#1a1a1b] dark:text-white logo'>
           {' '}
-          {siteConfig('TITLE')}
+          {siteConfig('TITLE')}<span className='text-[#4285f4] dark:text-[#8ab4f8]'>.</span>
         </div>
         <div
           data-aos='fade-down'
@@ -25,7 +25,7 @@ const Logo = props => {
           data-aos-delay='300'
           data-aos-once='true'
           data-aos-anchor-placement='top-bottom'
-          className='text-xs tracking-[0.35em] text-[#1a73e8] dark:text-[#8ab4f8] text-center'>
+          className='text-xs tracking-[0.2em] text-[#70757a] dark:text-[#9aa0a6] text-center'>
           {' '}
           {siteConfig('DESCRIPTION')}
         </div>
