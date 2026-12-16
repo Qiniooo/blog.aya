@@ -10,8 +10,8 @@ const InfoCard = (props) => {
         <div className='hover:rotate-45 hover:scale-125 transform duration-200 cursor-pointer' onClick={ () => { Router.push('/') }}>
         <LazyImage src={siteInfo?.icon} className='rounded-full' width={120} height={120} alt={siteConfig('AUTHOR')}/>
         </div>
-        <div className='text-2xl font-serif dark:text-white py-2 hover:scale-105 transform duration-200'>{siteConfig('AUTHOR')}</div>
-        <div className='font-light dark:text-white py-2 hover:scale-105 transform duration-200 text-center'>{siteConfig('BIO')}</div>
+        <div className='text-2xl font-semibold dark:text-white py-2 hover:scale-105 transform duration-200'>{siteConfig('AUTHOR')}</div>
+        <div className='text-sm text-gray-500 dark:text-gray-400 py-1 text-center'>{siteConfig('BIO')}</div>
         <SocialButton/>
     </div>
   </>
