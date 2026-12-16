@@ -36,7 +36,7 @@ export default function ArticleDetail(props) {
 
   return (
     <div className='shadow md:hover:shadow-2xl overflow-x-auto flex-grow mx-auto w-screen md:w-full '>
-      <div className='overflow-y-hidden py-10 px-4 lg:pt-24 md:px-24  dark:border-gray-700 bg-white dark:bg-hexo-black-gray'>
+      <div className='overflow-y-hidden py-8 px-4 md:px-10 lg:px-14 lg:pt-14  dark:border-gray-700 bg-white dark:bg-hexo-black-gray'>
         {showArticleInfo && (
           <header {...aosProps}>
             {/* 头图 */}
@@ -54,7 +54,7 @@ export default function ArticleDetail(props) {
               )}
 
             {/* title */}
-            <div className=' text-center font-bold text-3xl text-black dark:text-white font-serif pt-6'>
+            <div className='text-center font-extrabold text-2xl md:text-[2rem] leading-snug tracking-tight text-black dark:text-white pt-4 [text-wrap:balance]'>
               {siteConfig('POST_TITLE_ICON') && (
                 <NotionIcon icon={post.pageIcon} />
               )}
@@ -89,7 +89,7 @@ export default function ArticleDetail(props) {
                 )}
               </div>
 
-              <WordCount wordCount={post.wordCount} readTime={post.readTime} />
+              <div className='flex justify-center'><WordCount wordCount={post.wordCount} readTime={post.readTime} /></div>
             </section>
           </header>
         )}

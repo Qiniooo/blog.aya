@@ -33,47 +33,137 @@ const Style = () => {
       }
 
       
-      // 文章正文统一排版
+      // 文章正文统一排版：拉开字体对比
       #theme-next .notion-page-content {
         font-size: 16px;
-        line-height: 1.85;
+        line-height: 1.8;
+        color: #3f4756;
+        overflow-wrap: break-word;
+      }
+      .dark #theme-next .notion-page-content {
+        color: #c9ced6;
+      }
+      #theme-next .notion-h1,
+      #theme-next .notion-h2,
+      #theme-next .notion-h3 {
+        color: #111827;
+        letter-spacing: -0.01em;
+        line-height: 1.35;
+      }
+      .dark #theme-next .notion-h1,
+      .dark #theme-next .notion-h2,
+      .dark #theme-next .notion-h3 {
+        color: #f3f4f6;
       }
       #theme-next .notion-h1 {
-        font-size: 1.5em;
-        font-weight: 700;
-        margin-top: 1.6em;
-        margin-bottom: 0.6em;
+        font-size: 1.55em;
+        font-weight: 800;
+        margin-top: 1.5em;
+        margin-bottom: 0.55em;
         padding-bottom: 0.3em;
-        border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+        border-bottom: 2px solid rgba(78, 128, 238, 0.35);
       }
       #theme-next .notion-h2 {
-        font-size: 1.25em;
-        font-weight: 700;
-        margin-top: 1.4em;
-        margin-bottom: 0.5em;
+        font-size: 1.38em;
+        font-weight: 800;
+        margin-top: 1.65em;
+        margin-bottom: 0.55em;
+        padding-left: 0.55em;
+        border-left: 4px solid #4e80ee;
       }
       #theme-next .notion-h3 {
-        font-size: 1.1em;
-        font-weight: 600;
-        margin-top: 1.2em;
+        font-size: 1.12em;
+        font-weight: 700;
+        margin-top: 1.25em;
         margin-bottom: 0.4em;
       }
+      #theme-next .notion-page-content strong,
+      #theme-next .notion-page-content b {
+        color: #111827;
+        font-weight: 700;
+      }
+      .dark #theme-next .notion-page-content strong,
+      .dark #theme-next .notion-page-content b {
+        color: #ffffff;
+      }
       #theme-next .notion-text {
-        margin: 0.55em 0 !important;
+        margin: 0.6em 0 !important;
         padding: 0 !important;
+      }
+      #theme-next .notion-page-content a.notion-link {
+        color: #2563eb;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        text-decoration-color: rgba(37, 99, 235, 0.45);
+      }
+      .dark #theme-next .notion-page-content a.notion-link {
+        color: #7aa7ff;
+        text-decoration-color: rgba(122, 167, 255, 0.5);
+      }
+      #theme-next .notion-inline-code {
+        background: rgba(78, 128, 238, 0.1);
+        color: #1e40af;
+        font-size: 0.88em;
+        padding: 0.1em 0.38em;
+        border-radius: 5px;
+      }
+      .dark #theme-next .notion-inline-code {
+        background: rgba(122, 167, 255, 0.16);
+        color: #a8c4ff;
+      }
+      #theme-next .notion-list li {
+        margin: 0.35em 0;
+      }
+      #theme-next .notion-list li::marker {
+        color: #4e80ee;
+        font-weight: 700;
       }
       #theme-next .notion-simple-table {
         font-size: 0.92em;
-        margin: 0.8em 0;
+        margin: 0.9em 0;
+        width: 100%;
       }
-      #theme-next .notion-simple-table td {
-        padding: 0.45em 0.7em;
+      #theme-next .notion-simple-table td,
+      #theme-next .notion-simple-table th {
+        padding: 0.5em 0.75em;
         border: 1px solid rgba(128, 128, 128, 0.25) !important;
+        vertical-align: top;
+        word-break: break-word;
+      }
+      #theme-next .notion-simple-table td:first-child,
+      #theme-next .notion-simple-table th:first-child {
+        width: 26%;
+        font-weight: 700;
+        color: #111827;
+        white-space: nowrap;
+      }
+      .dark #theme-next .notion-simple-table td:first-child,
+      .dark #theme-next .notion-simple-table th:first-child {
+        color: #f3f4f6;
+      }
+      #theme-next .notion-code {
+        padding: 14px 16px !important;
+        font-size: 0.85em;
+        line-height: 1.65;
+      }
+      #theme-next .code-toolbar .toolbar {
+        opacity: 1 !important;
+      }
+      #theme-next .code-toolbar .toolbar-item button,
+      #theme-next .code-toolbar .toolbar-item span {
+        color: #e5e7eb !important;
+        background: rgba(0, 0, 0, 0.55) !important;
+        padding: 2px 8px;
+        border-radius: 6px;
       }
       #theme-next .notion-quote {
-        border-left-width: 3px;
+        border-left: 4px solid #4e80ee;
         border-radius: 0 8px 8px 0;
-        margin: 0.8em 0;
+        margin: 0.9em 0;
+        color: #111827;
+      }
+      .dark #theme-next .notion-quote {
+        color: #f3f4f6;
       }
 
       ${themeConsoleStyle('next', CONFIG)}
