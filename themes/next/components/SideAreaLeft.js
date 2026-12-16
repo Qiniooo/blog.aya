@@ -32,7 +32,7 @@ const SideAreaLeft = props => {
       }>
       <section className='w-60'>
         {/* 菜单 */}
-        <section className='shadow hidden lg:block mb-5 pb-4 bg-white dark:bg-hexo-black-gray hover:shadow-xl duration-200'>
+        <section className='rounded-xl border border-gray-100 dark:border-gray-800 shadow-sm hidden lg:block mb-4 pb-4 bg-white dark:bg-hexo-black-gray hover:shadow-md transition-shadow duration-200'>
           <Logo className='min-h-32 ' {...props} />
           <div className='pt-2 px-2 '>
             <MenuList allowCollapse={true} {...props} />

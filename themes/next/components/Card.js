@@ -7,7 +7,7 @@ const Card = (props) => {
   const { children, headerSlot, className } = props
   return <div className={className}>
         <>{headerSlot}</>
-        <section className="shadow px-2 py-4 bg-white dark:bg-hexo-black-gray hover:shadow-xl duration-200">
+        <section className="rounded-xl border border-gray-100 dark:border-gray-800 shadow-sm px-2 py-4 bg-white dark:bg-hexo-black-gray hover:shadow-md transition-shadow duration-200">
             {children}
         </section>
     </div>
