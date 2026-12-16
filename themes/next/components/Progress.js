@@ -55,9 +55,9 @@ const Progress = ({ targetRef, showPercent = true }) => {
   }, [scrollListener])
 
   return (
-    <div className="h-4 w-full shadow-2xl bg-gray-400 ">
+    <div className="h-1.5 w-full bg-gray-300 dark:bg-gray-700 rounded-full overflow-hidden">
       <div
-        className="h-4 bg-gray-600 duration-200"
+        className="h-1.5 bg-blue-500 duration-200"
         style={{ width: `${percent}%` }}
       >
         {showPercent && (
