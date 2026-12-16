@@ -16,10 +16,12 @@ module.exports = {
   FONT_SUBSET: process.env.NEXT_PUBLIC_FONT_SUBSET || 'chinese-simplified',
   // 无衬线字体 例如'"LXGW WenKai"'
   FONT_SANS: [
-    // '"LXGW WenKai"',
-    '"PingFang SC"',
     '-apple-system',
     'BlinkMacSystemFont',
+    '"PingFang SC"',
+    '"Google Sans"',
+    '"Noto Sans SC"',
+    '"Source Han Sans SC"',
     '"Hiragino Sans GB"',
     '"Microsoft YaHei"',
     '"Segoe UI Emoji"',
