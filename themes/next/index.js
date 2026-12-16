@@ -164,7 +164,7 @@ const LayoutBase = props => {
           {/* 中央内容 */}
           <section
             id='container-inner'
-            className={`${siteConfig('NEXT_NAV_TYPE', null, CONFIG) !== 'normal' ? 'mt-24' : ''} lg:max-w-3xl xl:max-w-4xl flex-grow md:mt-0 min-h-screen w-full relative z-10`}
+            className={`${siteConfig('NEXT_NAV_TYPE', null, CONFIG) !== 'normal' ? 'mt-24' : ''} lg:max-w-3xl xl:max-w-3xl flex-grow md:mt-0 min-h-screen w-full relative z-10`}
             ref={targetRef}>
             {children}
           </section>
