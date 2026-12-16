@@ -34,13 +34,13 @@ const Style = () => {
 
       
       // 文章正文统一排版：拉开字体对比
-      #theme-next .notion-page-content {
+      #theme-next #article-wrapper .notion {
         font-size: 16px;
         line-height: 1.8;
         color: #3f4756;
         overflow-wrap: break-word;
       }
-      .dark #theme-next .notion-page-content {
+      .dark #theme-next #article-wrapper .notion {
         color: #c9ced6;
       }
       #theme-next .notion-h1,
@@ -77,27 +77,31 @@ const Style = () => {
         margin-top: 1.25em;
         margin-bottom: 0.4em;
       }
-      #theme-next .notion-page-content strong,
-      #theme-next .notion-page-content b {
+      #theme-next #article-wrapper .notion strong,
+      #theme-next #article-wrapper .notion b {
         color: #111827;
         font-weight: 700;
+        letter-spacing: normal;
       }
-      .dark #theme-next .notion-page-content strong,
-      .dark #theme-next .notion-page-content b {
+      .dark #theme-next #article-wrapper .notion strong,
+      .dark #theme-next #article-wrapper .notion b {
         color: #ffffff;
       }
       #theme-next .notion-text {
         margin: 0.6em 0 !important;
         padding: 0 !important;
       }
-      #theme-next .notion-page-content a.notion-link {
-        color: #2563eb;
+      #theme-next #article-wrapper .notion a.notion-link {
+        color: #2563eb !important;
+        opacity: 1;
+        font-weight: 500;
+        border-bottom: none !important;
         text-decoration: underline;
         text-underline-offset: 3px;
         text-decoration-color: rgba(37, 99, 235, 0.45);
       }
-      .dark #theme-next .notion-page-content a.notion-link {
-        color: #7aa7ff;
+      .dark #theme-next #article-wrapper .notion a.notion-link {
+        color: #7aa7ff !important;
         text-decoration-color: rgba(122, 167, 255, 0.5);
       }
       #theme-next .notion-inline-code {
@@ -122,6 +126,13 @@ const Style = () => {
         font-size: 0.92em;
         margin: 0.9em 0;
         width: 100%;
+        table-layout: fixed;
+      }
+      #theme-next .notion-simple-table col:first-child {
+        width: 26% !important;
+      }
+      #theme-next .notion-simple-table col:last-child {
+        width: 74% !important;
       }
       #theme-next .notion-simple-table td,
       #theme-next .notion-simple-table th {
@@ -142,9 +153,18 @@ const Style = () => {
         color: #f3f4f6;
       }
       #theme-next .notion-code {
-        padding: 14px 16px !important;
-        font-size: 0.85em;
-        line-height: 1.65;
+        padding: 10px 14px !important;
+        margin: 0.55em 0 !important;
+        font-size: 0.84em;
+        line-height: 1.55;
+      }
+      #theme-next .code-toolbar {
+        margin: 0.55em 0;
+      }
+      #theme-next .code-toolbar .toolbar-item button,
+      #theme-next .code-toolbar .toolbar-item span {
+        font-size: 11px;
+        line-height: 1.4;
       }
       #theme-next .code-toolbar .toolbar {
         opacity: 1 !important;
