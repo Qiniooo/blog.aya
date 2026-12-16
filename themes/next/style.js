@@ -9,6 +9,7 @@ import { themeConsoleStyle } from '@/lib/themeConsoleStyle'
 const Style = () => {
   return (
     <style jsx global>{`
+      @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap');
       // 底色
       body {
         background-color: #eeedee;
