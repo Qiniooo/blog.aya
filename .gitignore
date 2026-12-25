@@ -71,3 +71,8 @@ webpack-internal:/
 
 # Local Cloudflare Worker route configuration
 /cloudflare/notion-image-proxy/wrangler.toml
+
+# AI collaboration notes (local only)
+_project-ai/
+OPTIMIZATION_SUMMARY.md
+PROJECT_COMPLETION_REPORT.md
