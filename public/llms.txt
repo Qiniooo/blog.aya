@@ -1,0 +1,14 @@
+# AYA
+
+> Trade & Tech. 技术分享与交易复盘博客，记录路由器固件、SSH、DDNS 等实测过程。
+
+## 文章
+
+- [中兴E2633开SSH自启与IPv6 DDNS记录](https://www.ayaduo.com/article/router-ssh-ddns): 中兴 E2633（晴天 AX3000 固件）工厂模式拿 root、软浮点交叉编译 dropbear、借 UU 插件包装脚本实现 SSH 开机自启，再用 VPS 汇报服务做 IPv6 DDNS。不刷第三方固件，可完整还原。
+- [BTC 试水盘复盘](https://www.ayaduo.com/article/btc-trial-review-2026-12-09): 交易复盘记录。
+- [交易复盘](https://www.ayaduo.com/article/trade-review-2026-12-08): 交易复盘记录。
+
+## 站点
+
+- [首页](https://www.ayaduo.com)
+- [站点地图](https://www.ayaduo.com/sitemap.xml)
