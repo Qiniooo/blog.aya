@@ -53,7 +53,7 @@ function generateLocalesSitemap(link, allPages, locale) {
       loc: buildSitemapLoc({ baseUrl: normalizedLink, locale: normalizedLocale }),
       lastmod: dateNow,
       changefreq: 'daily',
-      priority: '0.7'
+      priority: '1.0'
     },
     {
       loc: buildSitemapLoc({
@@ -124,7 +124,7 @@ function generateLocalesSitemap(link, allPages, locale) {
           loc,
           lastmod: toSitemapDateString(post?.publishDay, dateNow),
           changefreq: 'daily',
-          priority: '0.7'
+          priority: '0.8'
         }
       })
       ?.filter(Boolean) ?? []
