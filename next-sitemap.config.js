@@ -8,7 +8,14 @@ module.exports = {
   changefreq: 'daily',
   priority: 0.7,
   generateRobotsTxt: false,
-  sitemapSize: 7000
+  sitemapSize: 7000,
+  transform: async (config, path) => ({
+    loc: path,
+    changefreq: config.changefreq,
+    priority: path === '/' ? 1.0 : path.startsWith('/article/') ? 0.8 : config.priority,
+    lastmod: config.autoLastmod ? new Date().toISOString() : undefined,
+    alternateRefs: config.alternateRefs ?? []
+  })
   // ...other options
   // https://github.com/iamvishnusankar/next-sitemap#configuration-options
 }
